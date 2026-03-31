@@ -1,0 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cinzel", serif;
+  --font-sans: "Montserrat", sans-serif;
+  
+  --color-obsidian: #0A0A0A;
+  --color-sultan-gold: #D4AF37;
+  --color-champagne: #F3E5AB;
+  --color-charcoal: #2C2C2C;
+}
+
+body {
+  background-color: var(--color-obsidian);
+  color: var(--color-champagne);
+  font-family: var(--font-sans);
+}
